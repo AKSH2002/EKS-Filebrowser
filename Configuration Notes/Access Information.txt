@@ -1,0 +1,3 @@
+URL - http://ae5a392aad8ef4a5ea2f1ffa1eacecc0-760230504.us-east-1.elb.amazonaws.com
+UserId - admin 
+Password - Password@123456

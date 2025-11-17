@@ -1,0 +1,13 @@
+apiVersion: v1
+kind: PersistentVolumeClaim
+metadata:
+  name: filebrowser-s3-pvc
+  namespace: filebrowser
+spec:
+  accessModes:
+    - ReadWriteMany
+  storageClassName: ""
+  volumeName: filebrowser-s3-pv
+  resources:
+    requests:
+      storage: 10Gi
